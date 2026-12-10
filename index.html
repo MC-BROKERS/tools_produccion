@@ -528,7 +528,6 @@
           </div>
           <div class="mt-3 pt-3 border-t border-gray-100 text-xs text-gray-400 flex gap-4">
             <span>Riesgo: <strong id="vt-riesgo-label" class="text-gray-600">—</strong></span>
-            <span>Edad efectiva: <strong id="vt-edad-efectiva-label" class="text-gray-600">—</strong></span>
             <span>SA: <strong id="vt-sa-label" class="text-gray-600">—</strong></span>
           </div>
         </div>
@@ -903,7 +902,6 @@
         // Etiquetas informativas
         const riesgoLabels = { HFE:'Hombre Fumador', HNFE:'Hombre No Fumador', MFE:'Mujer Fumadora', MNFE:'Mujer No Fumadora' };
         $('#vt-riesgo-label').textContent       = riesgoLabels[riesgo] + ` (${riesgo})`;
-        $('#vt-edad-efectiva-label').textContent = r.edadEfectiva + ' años';
         $('#vt-sa-label').textContent            = formatMoney(sa);
 
       } catch (e) {
