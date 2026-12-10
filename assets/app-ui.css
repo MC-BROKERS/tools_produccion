@@ -50,6 +50,22 @@ h1,h2,h3{font-family:var(--font-heading);font-weight:550;letter-spacing:-.025em;
 .quote-inputs .validity-row .label{margin:0}
 .label{font-family:var(--font-body);font-size:13px;font-weight:500;color:var(--ink);margin-bottom:7px}
 .input,select,.search-input,.ms-search-bar{font-family:var(--font-body);font-size:16px;line-height:1.4;min-height:46px;padding:10px 12px;border-radius:3px;border-color:var(--line-strong);box-shadow:none;color:var(--ink);background:#fff;max-width:100%;font-variant-numeric:tabular-nums}
+select.input {
+  -webkit-appearance: none;
+  appearance: none;
+  padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m3.5 5.75 4.5 4.5 4.5-4.5' fill='none' stroke='%2312243d' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+@media (forced-colors: active) {
+  select.input {
+    -webkit-appearance: auto;
+    appearance: auto;
+    padding-right: 12px;
+    background-image: none;
+  }
+}
 .input:focus,select:focus,.search-input:focus,.ms-search-bar:focus{outline:2px solid #0052A1;outline-offset:2px}
 input::placeholder{color:var(--muted);opacity:1}
 input[type=checkbox]{accent-color:#0052A1;width:18px;height:18px}
